@@ -2,9 +2,9 @@ Let's list here all User stories we think about:
 
 ID | Feature | Scope | User Story | Comments
 ----|-------- | ------------ | ------------- | ------
-US1 |     | Core | User can Access Landing Page | Y: niceToHave 
-US2 |     | Core | User can Access App What and How | Y: niceToHave
-US3 |     | Core | User can Create an Account | Y: niceToHave
+US1 |     | Core | Visitor can Access Landing Page | Y: niceToHave 
+US2 |     | Core | Visitor can Access App What and How | Y: niceToHave
+US3 |     | Core | Visitor can Create an Account | Y: niceToHave
 US4 |     | Core | User can LogIn to his account | Y: niceToHave
 US5 |     | Core | User can Access his Dashboard |
 US6 |     | Core | User can view a list of his Labs |I: niceToHave
@@ -19,7 +19,7 @@ US14 |      | Core | User can LogOut | Y: niceToHave
 US15 |      | Core | User can add/remove device |
 US16 |      | Core | User can add/remove reading from a specific sensor of a connected device | Y: niceToHave
 US17 |      | Core | User can upload a file with sensor readings to display | Y: niceToHave
-US18 |      | Core | User can watch a demo with sensor readings from some remote device or static dataset being displayed (possibly without need to login and maybe with some description, i.e, where the readings where taken, weather, location, etc) | Y: niceToHave, I: NiceToHave
+US18 |      | Core | Visitor can watch a demo with sensor readings from some remote device or static dataset being displayed (possibly without need to login and maybe with some description, i.e, where the readings where taken, weather, location, etc) | Y: niceToHave, I: NiceToHave
 US19 |      | Core | User can export/print charts | Y: niceToHave, I: niceToHave
 US20 |      | Core | User can export raw data |
 US21 |      | Core | User can search saved charts (by name,time, by type of sensor/device) etc | Y: Extra, I: Extra
