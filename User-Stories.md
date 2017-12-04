@@ -2,7 +2,7 @@ Let's list here all User stories we think about:
 
 ID | Feature | Scope | User Story | Comments
 ----|-------- | ------------ | ------------- | ------
-US1 |     | Core | User can Access Landing Page | Y: niceToHave
+US1 |     | Core | User can Access Landing Page | Y: niceToHave 
 US2 |     | Core | User can Access App What and How | Y: niceToHave
 US3 |     | Core | User can Create an Account | Y: niceToHave
 US4 |     | Core | User can LogIn to his account | Y: niceToHave
@@ -25,4 +25,4 @@ US20 |      | Core | User can export raw data |
 US21 |      | Core | User can search saved charts (by name,time, by type of sensor/device) etc | Y: Extra
 US22 |      | Core | User can add descriptions/comments to charts |
 US23 |      | Core | User can create a customised chart with sensor readings from multiple datasets/devices being tracked (i.e compare different temperatures) | Y: Extra
-US24 |      | Core | User can set the type of visualisation (line chart, scatter plot, etc) | Y: niceToHave
+US24 |      | Core | User can set the type of visualisation (line chart, scatter plot, etc) | Y: niceToHave, I: Extra
