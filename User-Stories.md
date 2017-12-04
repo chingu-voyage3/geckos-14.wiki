@@ -16,8 +16,8 @@ US11 |      | Core | User can view a list of the devices in the Lab
 US12 |      | Core | User can share a chart
 US13 |      | Core | User can change privacy of his labs
 US14 |      | Core | User can LogOut
-US15 |      | Core | User can LogOut
-US16 |      | Core | User can LogOut
+US15 |      | Core | 
+US16 |      | Core | 
 US17 |      | Core | User can add/remove device
 US18 |      | Core | User can add/remove reading from a specific sensor of a connected device
 US19 |      | Core | User can upload a file with sensor readings to display
