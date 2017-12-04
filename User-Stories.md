@@ -13,9 +13,9 @@ US8 |     | Core | User can Add a Lab |
 US9 |     | Core | User can Add Chart |
 US10 |      | Core | User can access to a Lab |
 US11 |      | Core | User can view a list of the devices in the Lab |
-US12 |      | Core | User can share a chart | Y: niceToHave
-US13 |      | Core | User can change privacy of his labs | Y: Extra
-US14 |      | Core | User can LogOut | Y: niceToHave
+US12 |      | Core | User can share a chart | Y: niceToHave, I:Extra
+US13 |      | Core | User can change privacy of his labs | Y: Extra, I:Extra
+US14 |      | Core | User can LogOut | Y: niceToHave, I:niceToHave
 US15 |      | Core | User can add/remove device |
 US16 |      | Core | User can add/remove reading from a specific sensor of a connected device | Y: niceToHave
 US17 |      | Core | User can upload a file with sensor readings to display | Y: niceToHave
