@@ -19,10 +19,10 @@ US14 |      | Core | User can LogOut | Y: niceToHave, I:niceToHave
 US15 |      | Core | User can add/remove device |
 US16 |      | Core | User can add/remove reading from a specific sensor of a connected device | Y: niceToHave
 US17 |      | Core | User can upload a file with sensor readings to display | Y: niceToHave
-US18 |      | Core | User can watch a demo with sensor readings from some remote device or static dataset being displayed (possibly without need to login and maybe with some description, i.e, where the readings where taken, weather, location, etc) | Y: niceToHave
-US19 |      | Core | User can export/print charts | Y: niceToHave
+US18 |      | Core | User can watch a demo with sensor readings from some remote device or static dataset being displayed (possibly without need to login and maybe with some description, i.e, where the readings where taken, weather, location, etc) | Y: niceToHave, I: NiceToHave
+US19 |      | Core | User can export/print charts | Y: niceToHave, I: niceToHave
 US20 |      | Core | User can export raw data |
-US21 |      | Core | User can search saved charts (by name,time, by type of sensor/device) etc | Y: Extra
+US21 |      | Core | User can search saved charts (by name,time, by type of sensor/device) etc | Y: Extra, I: Extra
 US22 |      | Core | User can add descriptions/comments to charts |
 US23 |      | Core | User can create a customised chart with sensor readings from multiple datasets/devices being tracked (i.e compare different temperatures) | Y: Extra, I: NiceToHave
 US24 |      | Core | User can set the type of visualisation (line chart, scatter plot, etc) | Y: niceToHave, I: Extra
