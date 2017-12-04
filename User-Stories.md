@@ -16,10 +16,10 @@ US11 |      | Core | User can view a list of the devices in the Lab
 US12 |      | Core | User can share a chart
 US13 |      | Core | User can change privacy of his labs
 US14 |      | Core | User can LogOut
-US15 |      | Core | 
-US16 |      | Core | 
-US17 |      | Core | User can add/remove device
-US18 |      | Core | User can add/remove reading from a specific sensor of a connected device
+US15 |      | Core | User can add/remove device
+US16 |      | Core | User can add/remove reading from a specific sensor of a connected device
+US17 |      | Core | User can view live feed from a connected device
+US18 |      | Core | 
 US19 |      | Core | User can upload a file with sensor readings to display
 US20 |      | Core | User can watch a demo with sensor readings from some remote device or static dataset being displayed (possibly without need to login and maybe with some description, i.e, where the readings where taken, weather, location, etc)
 US21 |      | Core | User can export/print charts
