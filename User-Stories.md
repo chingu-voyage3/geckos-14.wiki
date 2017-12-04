@@ -4,8 +4,8 @@ ID | Feature | Scope | User Story | Comments
 ----|-------- | ------------ | ------------- | ------
 US1 |     | Core | User can Access Landing Page | Y: niceToHave 
 US2 |     | Core | User can Access App What and How | Y: niceToHave
-US3 |     | Core | User can Create an Account | Y: niceToHave
-US4 |     | Core | User can LogIn to his account | Y: niceToHave
+US3 |     | Core | User can Create an Account | Y: niceToHave, I: niceToHave
+US4 |     | Core | User can LogIn to his account | Y: niceToHave, I:niceToHave
 US5 |     | Core | User can Access his Dashboard |
 US6 |     | Core | User can view a list of his Labs |
 US7 |     | Core | User can view a list of charts |
