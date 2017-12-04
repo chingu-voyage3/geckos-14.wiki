@@ -3,7 +3,7 @@ Let's list here all User stories we think about:
 ID | Feature | Scope | User Story | Comments
 ----|-------- | ------------ | ------------- | ------
 US1 |     | Core | User can Access Landing Page |
-US2 |     | Core | User can Access App What and How | Y: niceToHave A: niceToHave
+US2 |     | Core | User can Access App What and How |
 US3 |     | Core | User can Create an Account | Y: niceToHave, I: niceToHave, C: niceToHave A: niceToHave
 US4 |     | Core | User can LogIn to his account | Y: niceToHave, I:niceToHave, C: niceToHave A: niceToHave
 US5 |     | Core | User can Access his Dashboard |
