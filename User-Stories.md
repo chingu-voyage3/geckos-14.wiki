@@ -1,6 +1,7 @@
 Let's list here all User stories we think about:
 
 ID | Feature | Scope | User Story | Comments
+----|-------- | ------------ | ------------- | ------
 US1 |     | Core | User can Access Landing Page | Y: niceToHave 
 US2 |     | Core | User can Access App What and How | Y: niceToHave
 US3 |     | Core | User can Create an Account | Y: niceToHave, I: niceToHave, C: niceToHave
