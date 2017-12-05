@@ -4,13 +4,17 @@
 Tests used on code logic and components 
 #### Tools:
 Jest
-enzyme
+Enzyme
 Chai
+
+***
 
 ### Browser tests:
 #### Purpose:
 Tests used on DOM manipulation and quirks 
 #### Tools:
+
+***
 
 ### Continious Integration:
 #### Purpose:
