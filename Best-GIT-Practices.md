@@ -17,11 +17,15 @@
 <p>The remotes however do not automatically monitor changes in the remote repository. You need to do pull changes to get the latest updates. There are two ways how to do it:</p>
 <p>A 1. Do <i><b>git fetch upstream</b></i> to sync <i>upstream/master</i> branch with central project repository.</p>
 <p>2.You can now go to <i>upstream/master</i> branch (<i><b>git checkout upstream/master</b></i>), explore changes, etc.</p>
-<p>3. Go back to your master branch (<i><b>git checkout master</i></b> and do <i><b>git merge upstream/master</i></b>. This will sync your master branch with <i>upstream/master</i>.</p>
+<p>3. Go back to your master branch (<i><b>git checkout master</i></b>) and do <i><b>git merge upstream/master</i></b>. This will sync your master branch with <i>upstream/master</i>.</p>
 <p>B. Alternatively, you can do <i><b>git pull upstream</i></b>. This will perform <i>git fetch</i> + <i>git merge</i>- so update both <i>upstream/master</i> and <i>master</i> with one command.</p>
 
 <h5>Solving a merge conflict</h5>
-<p>Conflicting changes such as changes to the same line of a file will result in a merge conflict when you attempt to <i>merge</i> or <i>pull</i>. In this case git will abort the merge and display an error message that will tell that there is a merge conflict and in which file. When you open that file it will show the conflicting lines as they were during the last shared commit, how they are in your local version and how they are in the remote version you're attempting to merge together with some markup separating those. Edit the file as you would like it to appear and delete all the markup. Then add and commit the file (<i>git add "filename"</i>, <i>git commit -m "msg"</i>) and this will also complete the merge.</p>
+<p>Conflicting changes such as changes to the same line of a file will result in a merge conflict when you attempt to <i>merge</i> or <i>pull</i>. In this case git will abort the merge and display an error message that will tell that there is a merge conflict and in which file. You can also do <i><b>git status</b></i> and it will show if there is a merge conflict and in which file(s).</p>
+<p>To solve it:</p>
+<p>1. Open file in your editor. You'll see the conflicting lines in different versions separated by markup.</p>
+<p>2. Edit the file as you would like it to appear and delete all the markup.</p>
+<p>3. Add and commit the file (<i>git add "filename"</i>, <i>git commit -m "msg"</i>) and this will also complete the merge.</p>
 
 <h4>4.Pushing updates</h4>
 <p>Make sure that you have added and committed all the changes and pulled updates from the central repository (via the <i>upstream</i> remote) before you push. Push will also update the project fork on your github account.
