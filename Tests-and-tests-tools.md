@@ -7,6 +7,7 @@ Jest
 Enzyme
 Chai
 Mocha
+coveralls.io (ensuring all of our codebase is covered by our tests)
 
 ***
 
