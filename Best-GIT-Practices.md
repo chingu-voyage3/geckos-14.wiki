@@ -42,7 +42,16 @@ branch of your fork</p>
 
 
 <h4>6.Additionally</h4>
-<p><b>Undoing changes</b></p>
+<p><h5>Undoing changes</h5></p>
+<p><b><i>git checkout "filename"</i></b>- if the file is tracked this reset changes in work tree to match the index. So the file will return to the state when it was last staged</p>
+<p><b><i>git checkout "commit" "filename"</i></b>- this will reset the file to match the commit. Typical use would be <i>git checkout HEAD filename</i>- to revert uncommitted changes.</p>
+<p><b><i>git revert "commit"</i></b>- revert changes introduced by "commit". Will attempt to create a new commit that reverts the changes.</p>
+<p><b><i>git reset</i></b>- remove everything from staging area. Work tree remains unchanged.</p>
+<p><b><i>git reset "filename"</i></b> - remove "filename" from staging area. Work tree remains unchanged.</p>
+<p><b><i>git reset --hard</i></b> - reset the work tree and staging area to match most recent commit.</p>
+<p><b><i>git reset "commit"</i></b> - move current branch to "commit", reset staging area, but not work tree.</p>
+<p><b><i>git reset --hard "commit"</i></b> - move current branch to "commit", also reset staging area, but not work tree.</p>
+
 
 <p><b>Commands that you will likely use to work locally:</b></p>
 <p><b><i>git status</i></b>- shows the state or your repository. 'Untracked files' are files that you haven't added to the index.Do <i>git add "filename"</i> to stage them. 'Changes not staged for commit' are changes in files that are in index made after you last added them to index.  Do <i>git add "filename"</i> to stage them for the next commit. 'Changes to be commited' are the changes that will be included in the next commit. <i>git status</i> also shows on what branch you are and whether your branch is up-to-date behind or ahead of the associated remote branch.</p>
