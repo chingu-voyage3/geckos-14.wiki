@@ -4,7 +4,7 @@
 <p>1.2. Go to the forked geckos-14 repository on your own GitHub account, select <b>Clone or download</b> to get the URL.</p>
 <p>1.3. On your machine do <b><i>git clone "URL"</i></b>, where "URL" is the URL you copied in the step 1.2. This will create a local clone of the geckos-14 repository from your GitHub account. If you do <i>git remote</i> from the cloned directory it should show <i>origin</i>.This means that there is currently one remote associated with your local repository. The default name is <i>origin</i>, but you could set any name for it. The origin remote now holds URL for the fork on your account and this is where you will <i>push</i> changes. </p>
 <p>1.4. You need one more remote to get updates from the central project repository. This time go to the central geckos-14 repository and select <b>Clone or download</b> from there. </p>
-<p>1.5. Back in your local repository do <b><i>git add remote upstream "URL"</i></b>, where URL is the URL you copied in step 1.4. This will create another remote named <i>upstream<i/> and this is what you will use to <i>fetch</i> or <i>pull</i> changes from.</p>
+<p>1.5. Back in your local repository do <b><i>git add remote upstream "URL"</i></b>, where URL is the URL you copied in step 1.4. This will create another remote named <i>upstream</i> and this is what you will use to <i>fetch</i> or <i>pull</i> changes from.</p>
 
 <h4>2.Work locally</h4>
 <p>Work on the master branch of your repository. It is important that you commit regularly because this allows you to roll back easily if needed and you don't lose your work. </p>
