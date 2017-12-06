@@ -35,10 +35,15 @@
 <h4>5.Creating a pull request</h4>
 <p>1.Go to central project repository.</p>
 <p>2.Click <b>New pull request</b> under repository name, right of the branch selector.</p>
+<p>3. Click on <b>Compare across forks</b></p>
+<p>4. Make sure that the first part is the master branch of the central repository and second part is the master
+branch of your fork</p>
+<p>5.Name, description and create pull request.</p>
 
 
-
-<p><b>Commands that you will likely use:</b></p>
+<h4>Additionally</h4>
+<p><b>Undoing changes</b></p>
+<p><b>Commands that you will likely use to work locally:</b></p>
 <p><b><i>git status</i></b>- shows the state or your repository. 'Untracked files' are files that you haven't added to the index.Do <i>git add "filename"</i> to stage them. 'Changes not staged for commit' are changes in files that are in index made after you last added them to index.  Do <i>git add "filename"</i> to stage them for the next commit. 'Changes to be commited' are the changes that will be included in the next commit. <i>git status</i> also shows on what branch you are and whether your branch is up-to-date behind or ahead of the associated remote branch.</p>
 <p><b><i>git add "filename" </i></b>- add files to the index (this is also called staging). These will be included in the next commit. If you make changes to a file after staging it, you need to stage it again to include those changes in commit. <b><i>git add . </i></b> - stage everything in the repository. <b><i>git add --all</i></b>- basically this is what you'll need to use if you deleted a staged file and want to save these stages.</p>
 <p><b><i>git commit -m <msg></i></b>- commit staged changes to repository. <b><i>git commit -am "msg"</i></b>- you can use this if you don't want to mess around with staging all the changes- it will commit all staged files as they are in work tree, so you don't have to do <i>git add</i> again. It will not commit files that haven't been staged though.</p>
