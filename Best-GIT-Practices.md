@@ -2,7 +2,7 @@
 <h4>Start</h4>
 <p>1. On GitHub go to geckos-14 repository on chingu-voyage3 account and <b>fork</b> it to your own GitHub account.</p>
 <p>2. Go to the forked geckos-14 repository on your own GitHub account, select <b>Clone or download</b> to get the URL.</p>
-<p>3. On your machine do <b><i>git clone "URL"</i></b>, where "URL" is the URL you copied in the step 2. This will create a local clone of the geckos-14 repository from your GitHub account. If you do <i>git remote</i> from the cloned directory it should show <i>origin</i>.This means that there is one remote associated with that repository. The default name is origin, but you could set any name for it. Basically, this is a connection back to the repository allowing you to do <i>git fetch</i>, <i>git merge</i> or <i>git pull</i> to pull keep your clone up to date and push up your work.</p>
+<p>3. On your machine do <b><i>git clone "URL"</i></b>, where "URL" is the URL you copied in the step 2. This will create a local clone of the geckos-14 repository from your GitHub account. If you do <i>git remote</i> from the cloned directory it should show <i>origin</i>.This means that there is one remote associated with that repository. The default name is origin, but you could set any name for it. The origin remote now holds URL for the fork on your account and this is where you will push changes. </p><p>4.You need one more remote to get updates from the central project repository. This time go to the central geckos-14 repository and select <b>Clone or download</b> from there. </p><p>5.Back in your local repository do <b><i>git add remote upstream "URL"</i></b>, where URL is the URL you copied in step 4. This will create another remote named upstream and this is what you will use to <i>fetch</i> or <i>pull</i> changes from.</p>
 
 <h4>Work locally</h4>
 <p>Work on the master branch of your repository. It is important that you commit regularly because this allows you to roll back easily if needed and you don't lose your work. </p>
@@ -16,3 +16,4 @@
 <p><b><i>git diff</i></b> - shows difference between working tree and staging area.
 <b><i>git diff --staged</i></b>- shows difference between staging area and the latest commit.
 <b><i/>git diff HEAD</b></i>- shows difference between work tree and the latest commit.</p>
+
