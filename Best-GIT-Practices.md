@@ -1,4 +1,4 @@
-<h2>Forking Workflow</h2>[read more here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
+<h2>Forking Workflow</h2>
 <h4>1. Start</h4>
 <p>1.1. On GitHub go to geckos-14 repository on chingu-voyage3 account and <b>fork</b> it to your own GitHub account.</p>
 <p>1.2. Go to the forked geckos-14 repository on your own GitHub account, select <b>Clone or download</b> to get the URL.</p>
@@ -53,11 +53,15 @@ branch of your fork</p>
 <p><b><i>git reset --hard "commit"</i></b> - move current branch to "commit", also reset staging area, but not work tree.</p>
 
 
-<p><b>Commands that you will likely use to work locally:</b></p>
+<h5>Commands that you will likely use to work locally:<h5>
 <p><b><i>git status</i></b>- shows the state or your repository. 'Untracked files' are files that you haven't added to the index.Do <i>git add "filename"</i> to stage them. 'Changes not staged for commit' are changes in files that are in index made after you last added them to index.  Do <i>git add "filename"</i> to stage them for the next commit. 'Changes to be commited' are the changes that will be included in the next commit. <i>git status</i> also shows on what branch you are and whether your branch is up-to-date behind or ahead of the associated remote branch.</p>
 <p><b><i>git add "filename" </i></b>- add files to the index (this is also called staging). These will be included in the next commit. If you make changes to a file after staging it, you need to stage it again to include those changes in commit. <b><i>git add . </i></b> - stage everything in the repository. <b><i>git add --all</i></b>- basically this is what you'll need to use if you deleted a staged file and want to save these stages.</p>
 <p><b><i>git commit -m <msg></i></b>- commit staged changes to repository. <b><i>git commit -am "msg"</i></b>- you can use this if you don't want to mess around with staging all the changes- it will commit all staged files as they are in work tree, so you don't have to do <i>git add</i> again. It will not commit files that haven't been staged though.</p>
 <p><b><i>git diff</i></b> - shows difference between working tree and staging area.
 <b><i>git diff --staged</i></b>- shows difference between staging area and the latest commit.
 <b><i/>git diff HEAD</b></i>- shows difference between work tree and the latest commit.</p>
-
+<h5>Some links</h5>
+<p><b>Reviewing pull request</b> - https://help.github.com/articles/reviewing-proposed-changes-in-a-pull-request/</p>
+<p><b>Creating a pull request from a fork</b> - https://help.github.com/articles/creating-a-pull-request-from-a-fork/</p>
+<p><b>Forking workflow</b> - https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow</p>
+<p><b>General Git tutorial</b> - https://www.atlassian.com/git/tutorials/</p>
