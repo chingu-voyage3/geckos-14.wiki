@@ -6,6 +6,7 @@ Tests used on code logic and components
 Jest
 Enzyme
 Chai
+Mocha
 
 ***
 
