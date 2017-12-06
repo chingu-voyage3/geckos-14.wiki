@@ -28,9 +28,9 @@
 <p>3. Add and commit the file (<i>git add "filename"</i>, <i>git commit -m "msg"</i>) and this will also complete the merge.</p>
 
 <h4>4.Pushing updates</h4>
-<p>Make sure that you have added and committed all the changes and pulled updates from the central repository (via the <i>upstream</i> remote) before you push. Push will also update the project fork on your github account.
-<b>Important: you should only do <i>git push origin</i>, never <i>git push upstream</i></b></p>
-<p>Do <b><i>git push origin</i></b>. This will push changes up to you own github account. Check that updates are there.</p>
+<p>4.1 Make sure that you have added and committed all the changes and pulled updates from the central repository (via the <i>upstream</i> remote) before you push. (Push will also update the project fork on your github account.)</p>
+<p>4.2 Do <b><i>git push origin</i></b>. This will push changes up to you own github account. Check that updates are there.</p>
+<p><b>Important: you should only do <i>git push origin</i>, never <i>git push upstream</i></b></p>
 <p>//SOME STUFF ABOUT TESTING HERE??</p>
 <h4>5.Creating a pull request</h4>
 <p>1.Go to central project repository.</p>
@@ -41,8 +41,9 @@ branch of your fork</p>
 <p>5.Name, description and create pull request.</p>
 
 
-<h4>Additionally</h4>
+<h4>6.Additionally</h4>
 <p><b>Undoing changes</b></p>
+
 <p><b>Commands that you will likely use to work locally:</b></p>
 <p><b><i>git status</i></b>- shows the state or your repository. 'Untracked files' are files that you haven't added to the index.Do <i>git add "filename"</i> to stage them. 'Changes not staged for commit' are changes in files that are in index made after you last added them to index.  Do <i>git add "filename"</i> to stage them for the next commit. 'Changes to be commited' are the changes that will be included in the next commit. <i>git status</i> also shows on what branch you are and whether your branch is up-to-date behind or ahead of the associated remote branch.</p>
 <p><b><i>git add "filename" </i></b>- add files to the index (this is also called staging). These will be included in the next commit. If you make changes to a file after staging it, you need to stage it again to include those changes in commit. <b><i>git add . </i></b> - stage everything in the repository. <b><i>git add --all</i></b>- basically this is what you'll need to use if you deleted a staged file and want to save these stages.</p>
