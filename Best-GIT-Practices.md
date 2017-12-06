@@ -1,4 +1,4 @@
-<h2>Forking Workflow</h2>
+<h2>Forking Workflow</h2>[(read more here)](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 <h4>1. Start</h4>
 <p>1.1. On GitHub go to geckos-14 repository on chingu-voyage3 account and <b>fork</b> it to your own GitHub account.</p>
 <p>1.2. Go to the forked geckos-14 repository on your own GitHub account, select <b>Clone or download</b> to get the URL.</p>
