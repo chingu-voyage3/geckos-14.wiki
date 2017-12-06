@@ -2,9 +2,9 @@
 <h4>1. Start</h4>
 <p>1.1. On GitHub go to geckos-14 repository on chingu-voyage3 account and <b>fork</b> it to your own GitHub account.</p>
 <p>1.2. Go to the forked geckos-14 repository on your own GitHub account, select <b>Clone or download</b> to get the URL.</p>
-<p>1.3. On your machine do <b><i>git clone "URL"</i></b>, where "URL" is the URL you copied in the step 2. This will create a local clone of the geckos-14 repository from your GitHub account. If you do <i>git remote</i> from the cloned directory it should show <i>origin</i>.This means that there is one remote associated with that repository. The default name is <i>origin</i>, but you could set any name for it. The origin remote now holds URL for the fork on your account and this is where you will <i>push</i> changes. </p>
+<p>1.3. On your machine do <b><i>git clone "URL"</i></b>, where "URL" is the URL you copied in the step 1.2. This will create a local clone of the geckos-14 repository from your GitHub account. If you do <i>git remote</i> from the cloned directory it should show <i>origin</i>.This means that there is one remote associated with that repository. The default name is <i>origin</i>, but you could set any name for it. The origin remote now holds URL for the fork on your account and this is where you will <i>push</i> changes. </p>
 <p>1.4. You need one more remote to get updates from the central project repository. This time go to the central geckos-14 repository and select <b>Clone or download</b> from there. </p>
-<p>1.5. Back in your local repository do <b><i>git add remote upstream "URL"</i></b>, where URL is the URL you copied in step 4. This will create another remote named <i>upstream<i/> and this is what you will use to <i>fetch</i> or <i>pull</i> changes from.</p>
+<p>1.5. Back in your local repository do <b><i>git add remote upstream "URL"</i></b>, where URL is the URL you copied in step 1.4. This will create another remote named <i>upstream<i/> and this is what you will use to <i>fetch</i> or <i>pull</i> changes from.</p>
 
 <h4>2.Work locally</h4>
 <p>Work on the master branch of your repository. It is important that you commit regularly because this allows you to roll back easily if needed and you don't lose your work. </p>
@@ -17,11 +17,21 @@
 <p>The remotes however do not automatically monitor changes in the remote repository. You need to do pull changes to get the latest updates. There are two ways how to do it.</p>
 <p>You can use <i><b>git fetch upstream</b></i> and <i><b>git merge</i></b>. <i>git fetch</i> will update the <i>upstream/master</i> branch. You can then go to that branch (<i><b>git checkout upstream/master</b></i>), explore changes and when you're ready go back to your master(<i><b>git checkout master</b></i>) merge those changes.</p>
 <p>Alternatively, you can do <i><b>git pull upstream</i></b>. This will perform <i>git fetch</i> + <i>git merge</i>- so update both <i>upstream/master</i> and <i>master</i> with one command.</p>
+
 <h5>Solving merge conflict</h5>
 <p>Conflicting changes such as changes to the same line of a file will result in a merge conflict when you attempt to <i>merge</i> or <i>pull</i>. In this case git will abort the merge and display an error message that will tell that there is a merge conflict and in which file. When you open that file it will show the conflicting lines as they were during the last shared commit, how they are in your local version and how they are in the remote version you're attempting to merge together with some markup separating those. Edit the file as you would like it to appear and delete all the markup. Then add and commit the file (<i>git add "filename"</i>, <i>git commit -m "msg"</i>) and this will also complete the merge.</p>
-<h4>Pushing updates</h4>
-<p>Make sure that you have pulled updates from the central repository (via <i>upstream</i> remote before you push. Push will also update the project fork on your github account.
+
+<h4>4.Pushing updates</h4>
+<p>Make sure that you have added and committed all the changes and pulled updates from the central repository (via the <i>upstream</i> remote) before you push. Push will also update the project fork on your github account.
 <b>Important: you should only do <i>git push origin</i>, never <i>git push upstream</i></b></p>
+<p>Do <b><i>git push origin</i></b>. This will push changes up to you own github account. Check that updates are there.</p>
+<p>//SOME STUFF ABOUT TESTING HERE??</p>
+<h4>5.Creating a pull request</h4>
+<p>1.Go to central project repository.</p>
+<p>2.Click <b>New pull request</b> under repository name, right of the branch selector.</p>
+
+
+
 <p><b>Commands that you will likely use:</b></p>
 <p><b><i>git status</i></b>- shows the state or your repository. 'Untracked files' are files that you haven't added to the index.Do <i>git add "filename"</i> to stage them. 'Changes not staged for commit' are changes in files that are in index made after you last added them to index.  Do <i>git add "filename"</i> to stage them for the next commit. 'Changes to be commited' are the changes that will be included in the next commit. <i>git status</i> also shows on what branch you are and whether your branch is up-to-date behind or ahead of the associated remote branch.</p>
 <p><b><i>git add "filename" </i></b>- add files to the index (this is also called staging). These will be included in the next commit. If you make changes to a file after staging it, you need to stage it again to include those changes in commit. <b><i>git add . </i></b> - stage everything in the repository. <b><i>git add --all</i></b>- basically this is what you'll need to use if you deleted a staged file and want to save these stages.</p>
