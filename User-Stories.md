@@ -9,7 +9,7 @@ US7 |     | Core | User can View a list of Viz |
 US9 |     | Core | User can Add/Remove Viz |
 US25 |     | Core | User can Access a list of Devices |
 US26 |     | Core | User can Discover all sensors/actuators connected to the Device |
-US15 |      | Core | User can Add/Remove Device |
+US15 |      | Core | User can Add/Remove Device | Should we also add Disable/enable?
 US16 |      | Core | User can Add/Remove Reading from a specific sensor of a connected device | This seems like US9 to me??
 US17 |      | Core | User can display a Viz from polled Data with a chose frequency | Copy example and launch on browser Example: https://github.com/webofthings/wot-book/blob/master/chapter2-hello-wot/client/ex-2.2-polling-temp-chart.html
 US27 |      | Core | User can display a Viz from RealTime Data using a WebSocket | Copy example and launch on browser Example: https://github.com/webofthings/wot-book/blob/master/chapter2-hello-wot/client/ex-2.3-websockets-temp-graph.html
