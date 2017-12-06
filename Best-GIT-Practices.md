@@ -1,4 +1,4 @@
-<h2>Forking Workflow</h2>[(read more here)](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
+<h2>Forking Workflow</h2>[read more here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 <h4>1. Start</h4>
 <p>1.1. On GitHub go to geckos-14 repository on chingu-voyage3 account and <b>fork</b> it to your own GitHub account.</p>
 <p>1.2. Go to the forked geckos-14 repository on your own GitHub account, select <b>Clone or download</b> to get the URL.</p>
@@ -14,14 +14,13 @@
 
 <h4>3.Pull updates</h4>
 <p>For this project we have decided to work in master branch whilst we are building the core app. You will work on the local master branch in your clone. The remotes that you added- origin and upstream - also have master branches (<i>origin/master</i> and <i>upstream/master</i>). Between other, these can be used to see where your project is in comparison with the remote repository. For example if you do <i>git commit</i>, the commit will be added to the master branch, but not to the <i>origin/master</i> or <i>upstream/master</i> and the status of you repo will be one commit ahead of the remote.</p>
-<p>The remotes however do not automatically monitor changes in the remote repository. You need to do pull changes to get the latest updates. There are two ways how to do it.</p>
-<p>A.</p>
-<p>1. Do <i><b>git fetch upstream</b></i> to sync <i>upstream/master</i> branch with central project repository.</p>
+<p>The remotes however do not automatically monitor changes in the remote repository. You need to do pull changes to get the latest updates. There are two ways how to do it:</p>
+<p>A 1. Do <i><b>git fetch upstream</b></i> to sync <i>upstream/master</i> branch with central project repository.</p>
 <p>2.You can now go to <i>upstream/master</i> branch (<i><b>git checkout upstream/master</b></i>), explore changes, etc.</p>
 <p>3. Go back to your master branch (<i><b>git checkout master</i></b> and do <i><b>git merge upstream/master</i></b>. This will sync your master branch with <i>upstream/master</i>.</p>
-<p>B.Alternatively, you can do <i><b>git pull upstream</i></b>. This will perform <i>git fetch</i> + <i>git merge</i>- so update both <i>upstream/master</i> and <i>master</i> with one command.</p>
+<p>B. Alternatively, you can do <i><b>git pull upstream</i></b>. This will perform <i>git fetch</i> + <i>git merge</i>- so update both <i>upstream/master</i> and <i>master</i> with one command.</p>
 
-<h5>Solving merge conflict</h5>
+<h5>Solving a merge conflict</h5>
 <p>Conflicting changes such as changes to the same line of a file will result in a merge conflict when you attempt to <i>merge</i> or <i>pull</i>. In this case git will abort the merge and display an error message that will tell that there is a merge conflict and in which file. When you open that file it will show the conflicting lines as they were during the last shared commit, how they are in your local version and how they are in the remote version you're attempting to merge together with some markup separating those. Edit the file as you would like it to appear and delete all the markup. Then add and commit the file (<i>git add "filename"</i>, <i>git commit -m "msg"</i>) and this will also complete the merge.</p>
 
 <h4>4.Pushing updates</h4>
