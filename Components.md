@@ -14,6 +14,8 @@
 <td></td>
 <td></td>
 <td><ul><li>C: Help Button, Purpose: access app's help pages</li>
+<li>C: DescriptionPanel, Purpose: show name of the app, short description, some image</li>
+<li>C: MenuPanel, Purpose: hold buttons(?) for the different options- login, help, watch demo</li>
 </ul></td>
 <td></td></tr>
 
