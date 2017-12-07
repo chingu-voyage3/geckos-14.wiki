@@ -27,11 +27,12 @@
 <td></td>
 <td></td></tr>
 
-<tr><td><b>Getstarted</b></td>
+<tr><td><b>HelpPage</b></td>
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td><ul><li>C: DescriptionPanel, Purpose: Hold descriptions of help topics, possibly in collapsible form, each
+identified by header</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Dashboard</b></td>
