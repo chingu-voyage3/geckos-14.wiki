@@ -10,7 +10,8 @@
 
 
 <tr><td><b>Landing Page</b></td>
-<td></td>
+<td><ul><li>C: DescriptionPanel, Purpose: show name of the app, short description, some image and Navlink towards GetStarted and in the future Register Page</li>
+</ul></td>
 <td></td>
 <td></td>
 <td><ul><li>C: DescriptionPanel, Purpose: show name of the app, short description, some image</li>
@@ -20,7 +21,7 @@
 <li>C: Help Button, Purpose: Allow user access app's help page</li></ul></td></tr>
 
 <tr><td><b>NavBar</b></td>
-<td></td>
+<td>NavBar is always visible and contains: links to Dashboard and GetStarted Components and later to Login/register. It'll contain Navlinks it is a react-router component allowing Navigation</td>
 <td></td>
 <td></td>
 <td></td>
@@ -35,7 +36,7 @@ identified by header</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Dashboard</b></td>
-<td></td>
+<td>TBD...</td>
 <td></td>
 <td></td>
 <td><ul><li>C: UserInfoPanel, Purpose: hold other user related components, like logout button,user avatar,possibly access to saved charts, etc.</li>
@@ -47,7 +48,7 @@ a pop-up field with help appears</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Footer</b></td>
-<td></td>
+<td>TBD..</td>
 <td></td>
 <td></td>
 <td></td>
