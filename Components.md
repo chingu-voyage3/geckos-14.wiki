@@ -2,15 +2,34 @@
 <p>Add components that you think should go in each container together with a short description of the purpose of the component</p>
 <table><tr><td><b>Containers</b></td><td><b>@JazyLabs</b></td><td><b>@cupidcoder</b></td><td><b>@mmckalan</b></td><td><b>@irbe</b></td><td><b>Example</b></td></tr>
 <tr><td><b>Landing Page</b></td><td></td><td></td><td></td><td></td><td><ul><li>C: Description Panel, Purpose: short description of the app</li><li>C: Help Button, Purpose: Allow user access app's help page</li></ul></td></tr>
-<tr><td><b>NavBar</b></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><b>Getstarted</b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>NavBar</b></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td></tr>
+
+<tr><td><b>Getstarted</b></td>
+<td></td>
+<td></td>
+<td></td>
+<td><ul><li>C: Help Button, Purpose: access app's help pages</li>
+</ul></td>
+<td></td></tr>
+
 <tr><td><b>Dashboard</b></td>
-<td></td><td></td><td></td>
+<td></td>
+<td></td>
+<td></td>
 <td><ul><li>C: UserInfoPanel, Purpose: hold other user related components, like logout button,user avatar,possibly access to saved charts, etc.</li>
 <li>C: DisplayPanel, Purpose: hold Chart components</li>
 <li>C: ControlPanel, Purpose: hold components that allow adding/removing devices, charts, selecting sensors, etc.</li>
-</ul>
-</td>
+<li>C: Help Button, Purpose: access app's help page</li></ul></td>
+<td></td></tr>
+
+<tr><td><b>Footer</b></td>
 <td></td>
-</tr>
-<tr><td><b>Footer</b></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<td></td>
+<td></td>
+<td></td>
+<td></td></tr></table>
