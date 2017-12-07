@@ -13,8 +13,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td><ul><li>C: Help Button, Purpose: access app's help pages</li>
-<li>C: DescriptionPanel, Purpose: show name of the app, short description, some image</li>
+<td><ul><li>C: DescriptionPanel, Purpose: show name of the app, short description, some image</li>
 <li>C: MenuPanel, Purpose: hold buttons(?) for the different options- login, help, watch demo</li>
 </ul></td>
 <td><ul><li>C: Description Panel, Purpose: short description of the app</li>
@@ -42,7 +41,9 @@ identified by header</li></ul></td>
 <td><ul><li>C: UserInfoPanel, Purpose: hold other user related components, like logout button,user avatar,possibly access to saved charts, etc.</li>
 <li>C: DisplayPanel, Purpose: hold Chart components</li>
 <li>C: ControlPanel, Purpose: hold components that allow adding/removing devices, charts, selecting sensors, etc.</li>
-<li>C: Help Button, Purpose: access app's help page</li></ul></td>
+<li>C: MenuPanel, Purpose: hold buttons that allow user access help pages, demo, aboutPage</li>
+<li>(possibly)C: HelpModeButton, Purpose: enable help mode where when user hovers over some component,
+a pop-up field with help appears</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Footer</b></td>
