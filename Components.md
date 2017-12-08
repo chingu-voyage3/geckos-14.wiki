@@ -10,7 +10,7 @@
 
 
 <tr><td><b>Landing Page</b></td>
-<td>C: DescriptionPanel, Purpose: show name of the app, short description, some image and Navlink towards GetStarted and in the future Register Page</td>
+<td>C: DescriptionPanel, Purpose: show name of the app, short description, a fitting Background and Navlink towards GetStarted and in the future Register Page</td>
 <td></td>
 <td></td>
 <td><ul><li>C: DescriptionPanel, Purpose: show name of the app, short description, some image</li>
@@ -35,13 +35,12 @@ identified by header</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Dashboard</b></td>
-<td>I see the dashboard being formed of 2 main components: 
+<td>I see the dashboard being formed of 2 main components:
 <ul>
 <li>DeviceList: Displaying the list of Connected Devices in a tree style manner </li>
 <li>VizList: Displaying the list of all created Viz in a free to move grid</li>
 </ul>
-Each components contains and Add Device/Viz Button
-Each component should have an Edit button
+Each components contains and Add Device/Viz Button and an Edit button
 </td>
 <td></td>
 <td></td>
