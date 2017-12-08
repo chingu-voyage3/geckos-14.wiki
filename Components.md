@@ -10,8 +10,7 @@
 
 
 <tr><td><b>Landing Page</b></td>
-<td><ul><li>C: DescriptionPanel, Purpose: show name of the app, short description, some image and Navlink towards GetStarted and in the future Register Page</li>
-</ul></td>
+<td>C: DescriptionPanel, Purpose: show name of the app, short description, some image and Navlink towards GetStarted and in the future Register Page</td>
 <td></td>
 <td></td>
 <td><ul><li>C: DescriptionPanel, Purpose: show name of the app, short description, some image</li>
@@ -28,7 +27,7 @@
 <td></td></tr>
 
 <tr><td><b>HelpPage</b></td>
-<td></td>
+<td>Step by step Tutorial with screenshots. Could be at first a stateless component and then we  if we want to do a interactive tutorial can be transformed into a more complex component.</td>
 <td></td>
 <td></td>
 <td><ul><li>C: DescriptionPanel, Purpose: Hold descriptions of help topics, possibly in collapsible form, each
@@ -36,7 +35,7 @@ identified by header</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Dashboard</b></td>
-<td>TBD...</td>
+<td>I see the dashboard being formed of 3 main components:</td>
 <td></td>
 <td></td>
 <td><ul><li>C: UserInfoPanel, Purpose: hold other user related components, like logout button,user avatar,possibly access to saved charts, etc.</li>
