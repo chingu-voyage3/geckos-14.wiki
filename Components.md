@@ -40,7 +40,7 @@ identified by header</li></ul></td>
 <li>DeviceList: Displaying the list of Connected Devices in a tree style manner </li>
 <li>VizList: Displaying the list of all created Viz in a free to move grid</li>
 </ul>
-Each components contains and Add Device/Viz Button and an Edit button
+Each components contains an Add Device/Viz Button and an Edit button
 </td>
 <td></td>
 <td></td>
