@@ -18,7 +18,7 @@
 <p>A 1. Do <i><b>git fetch upstream</b></i> to sync <i>upstream/master</i> branch with central project repository.</p>
 <p>2.You can now go to <i>upstream/master</i> branch (<i><b>git checkout upstream/master</b></i>), explore changes, etc.</p>
 <p>3. Go back to your master branch (<i><b>git checkout master</i></b>) and do <i><b>git merge upstream/master</i></b>. This will sync your master branch with <i>upstream/master</i>.</p>
-<p>B. Alternatively, you can do <i><b>git pull upstream</i></b>. This will perform <i>git fetch</i> + <i>git merge</i>- so update both <i>upstream/master</i> and <i>master</i> with one command. <br> <i> It would be good practice to first sync the central repo/upstream/master (https://github.com/chingu-voyage3/geckos-14.git) with your local master before pushing to your remote forked repo(https://github.com/<strong>your-username</strong>/geckos-14.git) on Github</i></p> 
+<p>B. Alternatively, you can do <i><b>git pull upstream</i></b>. This will perform <i>git fetch</i> + <i>git merge</i>- so update both <i>upstream/master</i> and <i>master</i> with one command. <br><br> <i> It would be good practice to first sync the central repo/upstream/master (https://github.com/chingu-voyage3/geckos-14.git) with your local master before pushing to your remote forked repo(https://github.com/<strong>your-username</strong>/geckos-14.git) on Github</i></p> 
 
 
 <h5>Solving a merge conflict</h5>
