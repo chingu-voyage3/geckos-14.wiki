@@ -35,7 +35,14 @@ identified by header</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Dashboard</b></td>
-<td>I see the dashboard being formed of 3 main components:</td>
+<td>I see the dashboard being formed of 2 main components: 
+<ul>
+<li>DeviceList: Displaying the list of Connected Devices in a tree style manner </li>
+<li>VizList: Displaying the list of all created Viz in a free to move grid</li>
+</ul>
+Each components contains and Add Device/Viz Button
+Each component should have an Edit button
+</td>
 <td></td>
 <td></td>
 <td><ul><li>C: UserInfoPanel, Purpose: hold other user related components, like logout button,user avatar,possibly access to saved charts, etc.</li>
