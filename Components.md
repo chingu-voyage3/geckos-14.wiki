@@ -24,14 +24,18 @@
 
 <tr><td><b>NavBar</b></td>
 <td>NavBar is always visible and contains: links to Dashboard and GetStarted Components and later to Login/register. It'll contain Navlinks it is a react-router component allowing Navigation</td>
-<td></td>
+  <td>
+    <li>Fixed. Links to Landing Page, About, Get Started, Components, Help. Later Login/LogOut/Register</li>
+  </td>
 <td></td>
 <td></td>
 <td></td></tr>
 
 <tr><td><b>HelpPage</b></td>
 <td>Step by step Tutorial with screenshots. Could be at first a stateless component and then we  if we want to do a interactive tutorial can be transformed into a more complex component.</td>
-<td></td>
+<td>
+  <li>FAQs, Some Tutorial, even could be a video.</li>
+</td>
 <td></td>
 <td><ul><li>C: DescriptionPanel, Purpose: Hold descriptions of help topics, possibly in collapsible form, each
 identified by header</li></ul></td>
