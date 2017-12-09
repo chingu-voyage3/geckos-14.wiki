@@ -12,7 +12,10 @@
 <tr><td><b>Landing Page</b></td>
 <td>C: DescriptionPanel, Purpose: show name of the app, short description, a fitting Background and Navlink towards GetStarted and in the future Register Page</td>
 <td></td>
-<td></td>
+  <td>
+    <li>C: Description Panel</li>
+    <li>Purpose: A quick view of the app, features and a button to get started. Some image could be too.</li>
+  </td>
 <td><ul><li>C: DescriptionPanel, Purpose: show name of the app, short description, some image</li>
 <li>C: MenuPanel, Purpose: hold buttons(?) for the different options- login, help, watch demo</li>
 </ul></td>
