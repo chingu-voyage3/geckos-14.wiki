@@ -16,7 +16,7 @@
         <li> Purpose: The landing page can tackle US1 and US2. </li>
         <li> A welcome big text with a catchy phrase and nice background image and two buttons (learn more and get started) </li>
        <li> (learn more) takes the user down the page consisting of different sections; each section containing and explaining a brief feature of the app (each section would have nice a background and related graphics/icon) </li>
-       <li> The last section can contain a GIF(showing a basic application of the app); this would probably be added after the dashboard is completed or almost completed, and then the (get started) button again that takes the user to the dashboard </li>
+       <li> The last section can contain a GIF(illustrating a basic usage of the app); this would probably be added after the dashboard is completed or almost completed, and then the (get started) button again that takes the user to the dashboard </li>
     </ul>
 </td>
   <td>
