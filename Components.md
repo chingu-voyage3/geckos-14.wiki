@@ -42,12 +42,16 @@ identified by header</li></ul></td>
 <td></td></tr>
 
 <tr><td><b>Dashboard</b></td>
-<td>I see the dashboard being formed of 2 main components:
-<ul>
-<li>DeviceList: Displaying the list of Connected Devices in a tree style manner </li>
-<li>VizList: Displaying the list of all created Viz in a free to move grid</li>
-</ul>
-Each components contains an Add Device/Viz Button and an Edit button
+<td>It is composed of 2 Main Components:
+- DevicePanel
+- VizPanel
+Eaxh one of them contains an ActionPanel, A list and items. 
+The DevicePanel contains:
+- DeviceList which display Devices
+- ActionPanel with specific Device actions
+The VizPanel contains:
+- VizList which is a draggable grid sytem displaying ShallowViz or Viz (they might be same component after refactor)
+- ActionPanel with specific Viz actions
 </td>
 <td></td>
 <td></td>
