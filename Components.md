@@ -11,7 +11,14 @@
 
 <tr><td><b>Landing Page</b></td>
 <td>C: DescriptionPanel, Purpose: show name of the app, short description, a fitting Background and Navlink towards GetStarted and in the future Register Page</td>
-<td></td>
+<td>
+    <ul>C: App Overview panel
+        <li> Purpose: The landing page can tackle US1 and US2. </li>
+        <li> A welcome big text with a catchy phrase and nice background image and two buttons (learn more and get started) </li>
+       <li> (learn more) takes the user down the page consisting of different sections; each section containing and explaining a brief feature of the app (each section would have nice a background and related graphics/icon) </li>
+       <li> The last section can contain a GIF(showing a basic application of the app); this would probably be added after the dashboard is completed or almost completed, and then the (get started) button again that takes the user to the dashboard </li>
+    </ul>
+</td>
   <td>
     <li>C: Description Panel</li>
     <li>Purpose: A quick view of the app, features and a button to get started. Some image could be too.</li>
@@ -32,7 +39,7 @@
 <td></td></tr>
 
 <tr><td><b>HelpPage</b></td>
-<td>Step by step Tutorial with screenshots. Could be at first a stateless component and then we  if we want to do a interactive tutorial can be transformed into a more complex component.</td>
+<td>Step by step Tutorial with screenshots. Could be at first a stateless component and then we if we want to do a interactive tutorial can be transformed into a more complex component.</td>
 <td>
   <li>FAQs, Some Tutorial, even could be a video.</li>
 </td>
