@@ -56,3 +56,11 @@ The lanes go as follow:
 
 *When a Task or Bug status changes, The Issue must be moved on the board too. (I'll look if it can be automated)
 *If you are out of tasks you need to check the Backlog and pick a Task to Do or a Bug to fix.
+
+### Issues Workflow:
+
+When you start working on a specific Task or Bug fix here are the steps you need to achieve on GitHub:
+
+1. Assign the Issue to yourself.
+2. Change Labels According to Status and Type of Work.
+3. Change the Issue position on the Project Board.
